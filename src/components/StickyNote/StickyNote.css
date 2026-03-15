@@ -1,0 +1,41 @@
+.sticky-note {
+	background: #ffeb3b;
+	border: 1px solid #f9f067;
+	border-radius: 6px;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+	padding: 12px;
+	position: absolute;
+	min-width: 150px;
+	min-height: 150px;
+	display: flex;
+	flex-direction: column;
+	transition:
+		box-shadow 0.2s ease,
+		transform 0.1s ease;
+}
+
+.sticky-note:hover {
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.sticky-note.dragging {
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+	transform: scale(1.02);
+	z-index: 999 !important;
+}
+
+.resize-handle {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+	width: 16px;
+	height: 16px;
+	cursor: nwse-resize;
+	background: linear-gradient(135deg, transparent 50%, rgba(0, 0, 0, 0.2) 50%);
+	border-bottom-right-radius: 6px;
+	transition: background 0.2s ease;
+}
+
+.resize-handle:hover {
+	background: linear-gradient(135deg, transparent 50%, rgba(0, 0, 0, 0.4) 50%);
+}
